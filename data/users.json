@@ -1,0 +1,31 @@
+[
+    {
+        "name": "x resturant",
+        "email": "fahimmontasiromar@gmail.com",
+        "phone": "01131772958",
+        "account_type": "donor",
+        "password_salt": "b2a17c93688f50447ee40ab983301bff",
+        "password_hash": "540e0dd480a98d3dc7441e59d0bf38fb954f936532dd7b6801f1540358a45b76",
+        "is_verified": true
+    },
+    {
+        "name": "Aaron Health Organaization(AHO)",
+        "email": "fahimmuntasiromar21@gmail.com",
+        "phone": "01131772958",
+        "account_type": "recipient",
+        "recipient_type": "Other",
+        "password_salt": "e330bdc90a5844f99916d9db05d025cd",
+        "password_hash": "d5b027d9042ce88c7bbb38836564e43224cf8c188cc3f63b79b981922ae5aa0f",
+        "is_verified": true
+    },
+    {
+        "name": "Y resturent klcc",
+        "email": "aaronmoontasir@gmail.com",
+        "phone": "01131772958",
+        "account_type": "donor",
+        "password": "aaron1234",
+        "password_salt": "4c6c29e9a01b38a3d9272d48342abcbd",
+        "password_hash": "927aab5b88c6ea06bb48297e30a8cbe28552e6521df8a7333c97ca46082cbb87",
+        "is_verified": true
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "donation_id": "d7b50ab7-7b6a-4b25-a158-0a4e75ec6bc7",
+        "donor_email": "fahimmontasiromar@gmail.com",
+        "food_name": "The Traditional Aglio Olio",
+        "food_category": "Cooked Meals",
+        "description": "Pasta made of Speghetini and olive oil with chillie flakes and chef secret ingredients.",
+        "quantity": 20,
+        "preparation_date": "2026-11-24",
+        "collection_deadline": "2026-11-25 18:00",
+        "storage_requirements": "Freezer",
+        "pickup_location": "City University",
+        "registration_date": "2026-12-24 10:44",
+        "status": "available"
+    },
+    {
+        "donation_id": "2a5156c0-92d4-4985-bec7-0c9e076dba91",
+        "donor_email": "fahimmontasiromar@gmail.com",
+        "food_name": "Luc Belaire Gold",
+        "food_category": "Packaged Food",
+        "description": "Champagne",
+        "quantity": 40,
+        "preparation_date": "2002-06-24",
+        "collection_deadline": "2026-12-12 18:00",
+        "storage_requirements": "Nothing",
+        "pickup_location": "YKO Club",
+        "registration_date": "2026-12-24 14:28",
+        "status": "available"
+    },
+    {
+        "donation_id": "cff53411-c986-4a7a-8fdf-643f5556bc6a",
+        "donor_email": "fahimmontasiromar@gmail.com",
+        "food_name": "glenfiddich 12",
+        "food_category": "Other",
+        "description": "glenfiddich 12 is a famosus whiskey",
+        "quantity": 170,
+        "preparation_date": "2000-12-12",
+        "collection_deadline": "2026-12-10 18:00",
+        "storage_requirements": "chiller",
+        "pickup_location": "klcc",
+        "registration_date": "2026-11-26 19:40",
+        "status": "available"
+    }
+]

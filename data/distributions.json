@@ -1,0 +1,28 @@
+[
+    {
+        "distribution_id": "9ebb1547-22ed-443f-8b20-c597feb7340c",
+        "request_id": "c2681a95-30c0-466b-933a-25225431e664",
+        "donation_id": "cff53411-c986-4a7a-8fdf-643f5556bc6a",
+        "donor_email": "fahimmontasiromar@gmail.com",
+        "recipient_email": "fahimmuntasiromar21@gmail.com",
+        "food_name": "glenfiddich 12",
+        "allocated_quantity": 30,
+        "pickup_location": "klcc",
+        "approval_date": "2026-11-26 21:47",
+        "distribution_date": null,
+        "status": "approved"
+    },
+    {
+        "distribution_id": "72dbd9c4-ad6b-41a5-b777-1f210f81e087",
+        "request_id": "2f8bece2-0037-46c0-ba56-a0695c43f7e8",
+        "donation_id": "cff53411-c986-4a7a-8fdf-643f5556bc6a",
+        "donor_email": "fahimmontasiromar@gmail.com",
+        "recipient_email": "fahimmuntasiromar21@gmail.com",
+        "food_name": "glenfiddich 12",
+        "allocated_quantity": 30,
+        "pickup_location": "klcc",
+        "approval_date": "2026-11-26 22:15",
+        "distribution_date": "2026-11-26 22:31",
+        "status": "distributed"
+    }
+]
